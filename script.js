@@ -5,14 +5,15 @@ console.log("JavaScript Poliban Digicraft Studio siap digunakan.");
 /* A. LOGIKA UNTUK HALAMAN PRODUK (produk.html) */
 // 1. Fungsi Konfirmasi Pemesanan Paket Layanan
 function pesanPaket(namaPaket, harga) {
-    let konfirmasi = confirm
+    let konfirmasi = confirm(
         "Anda memilih paket: " + namaPaket + " (" + harga + ")\n" +
         "Apakah Anda ingin melanjutkan ke halaman formulir kontak?"
-);
 
-if (konfirmasi) {
-    // Redirect ke halaman kontak jika pengguna menyetujui
-    window.location.href = "kontak.html";
+    );
+
+    if (konfirmasi) {
+        // Redirect ke halaman kontak jika pengguna menyetujui
+        window.location.href = "kontak.html";
     }
 }
 
@@ -49,11 +50,11 @@ function tambahInputLink() {
     jumlahLink++;
 
     // 1. Ambil elemen wadah penampung
-    let container = document.getElementsById("wadah-referensi");
+    let container = document.getElementById("wadah-referensi");
 
     // 2. Buat elemen baris wrapper baru (<div>)
     let divBaru = document.createElement("div");
-    divBaru.baseURI.className = "dynamic-input-row";
+    divBaru.className = "dynamic-input-row";
     divBaru.id = "referensi-row-" + jumlahLink;
 
     // 3. Masukkan template HTML untuk inputan baru beserta tombol hapus
@@ -73,6 +74,6 @@ function hapusInputLink(rowId) {
     let barisTarget = document.getElementById(rowId);
     if (barisTarget) {
         barisTarget.remove();
-        console.log("Elemen " + rowId + " berhasil dihapus.");
+        console.log("Elemen " + rowId + "berhasil dihapus.");
     }
 }

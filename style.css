@@ -310,10 +310,10 @@ footer {
 }
 
 /* PENATAAN INPUT TEKS, SELECT, DATE, DAN TEXTAREA */
-.form-group input[type"text"],
-.form-group input[type"email"],
-.form-group input[type"tel"],
-.form-group input[type"date"],
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="date"],
 .form-group select,
 .form-group textarea {
     width: 100%;
@@ -321,7 +321,7 @@ footer {
     font-family: inherit;
     font-size: 0.95rem;
     border: 1px solid var(--border-color);
-    border-radius 6px;
+    border-radius: 6px;
     background-color: var(--white);
     color: var(--secondary-color);
     transition: var(--transition fast);
@@ -432,7 +432,7 @@ footer {
     border-radius: 8px;
     overflow: hidden;
     margin-top: 10px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
     line-height: 0; /* MENGHILANGKAN GAP BAWAH IFRAME */
 }
 
